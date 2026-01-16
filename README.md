@@ -1,0 +1,2 @@
+# KundliGenerator
+Kundli JSON generator.
